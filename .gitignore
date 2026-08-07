@@ -3,3 +3,4 @@ note.db
 note.db-wal
 note.db-shm
 _*.txt
+_*.json
