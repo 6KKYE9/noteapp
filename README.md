@@ -1,8 +1,6 @@
 # noteapp
 
-一个个人笔记后端服务。Gin + GORM + SQLite，JWT 登录，笔记和标签多对多。
-
-数据库用的是 `glebarez/sqlite`（纯 Go 实现的 SQLite 驱动），不需要 CGO，Windows 上直接 `go build` 就能跑。
+笔记老是散在微信、备忘录、各种文档里，回头想找一句死活找不着？这个后端把笔记和标签归到一块，自己跑一个服务，想查就查。
 
 ## 跑起来
 
